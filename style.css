@@ -172,6 +172,12 @@ h2 {
   border-radius: 3px;
 }
 
+/* A tall figure shown smaller than the column, centred in its slot. */
+.pub-thumb img.thumb-small {
+  width: 75%;
+  margin: 0 auto;
+}
+
 .pub-body {
   flex: 1;
   min-width: 0;
@@ -308,6 +314,10 @@ h2 {
 
   .pub-thumb {
     width: 160px;
+  }
+
+  .pub-thumb img.thumb-small {
+    margin: 0;
   }
 
   .pub-thumb:empty {
